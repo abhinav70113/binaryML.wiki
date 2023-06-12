@@ -12,3 +12,5 @@ simultaneous predictions of f and z remain a difficult problem. They consistentl
 * lower average kernel size (around 15) is better
 * average filter size (around 400) was seen as well
 * average number of neurons in dense layers seems to have stronger correlation to accuracy compared to filter or kernel size
+
+![image](https://github.com/abhinav70113/binaryML/assets/56803143/42e90bb5-da97-48b1-bada-c5ed068fd89c)
