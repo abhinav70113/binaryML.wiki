@@ -1,6 +1,6 @@
 # Best models so far:
 
-## Regression
+## Regressors
 
 | Predictions | Model type | Median | Accuracy | Val loss | jobid |
 |-------------|-------------|---------|----------|-----------|-------|
@@ -8,7 +8,7 @@
 | f           | CNN (4 layers + dilation) | 0.132 | 88.5 | 0.8 | 1115202 | 
 | z | CNN (4 l + attention) | 0.3 | 70 | 0.08 | 1115199 | 
 
-## Classifier
+## Chunk Classifiers
 jobid: 112973 100%, 8 layers CNN with dilation
 
 # Mismatch results with the best models:
