@@ -1,4 +1,5 @@
 # Best models so far:
+
 | Predictions | Model type | Median | Accuracy | Val loss | jobid |
 |_____________|____________|________|__________|__________|_______|
 | f,z         | CNN (8 layers + custom loss) | 0.16,0.4 | 79.5,56 | 11.704 | 1051247 |
