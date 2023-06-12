@@ -12,6 +12,9 @@
 jobid: 112973 100%, 8 layers CNN with dilation
 
 # Mismatch results with the best models:
-mismatch_true_mean = 0.063, mismatch_true_median = 0.028
-mismatch_pred_mean = 0.069, mismatch_pred_median = 0.034
-mismatch_presto_mean = 0.097, mismatch_presto_median = 0.039
+
+|type|mismatch mean | mismatch median |
+|----|--------------|------------------|
+|true|  0.063 |  0.028 |
+|pred|  0.069 |  0.034 |
+|presto|  0.097|  0.039 |
