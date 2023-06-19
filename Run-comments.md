@@ -18,6 +18,7 @@ jobid: 112973 100%, 8 layers CNN with dilation
 |true|  0.063 |  0.028 |
 |pred|  0.069 |  0.034 |
 |presto|  0.097|  0.039 |
+|PulsarNet| 0.065 | 0.031 |
 
 <img width="744" alt="image" src="https://github.com/abhinav70113/binaryML/assets/56803143/28d00ef3-5584-4340-9a66-45c0680eb76a">
 
