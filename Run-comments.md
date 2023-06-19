@@ -16,7 +16,7 @@ jobid: 112973 100%, 8 layers CNN with dilation
 |type|mismatch mean | mismatch median |
 |----|--------------|------------------|
 |true|  0.063 |  0.028 |
-|pred|  0.069 |  0.034 |
+|Classifier before tuning|  0.069 |  0.034 |
 |presto|  0.097|  0.039 |
 |PulsarNet| 0.065 | 0.031 |
 
