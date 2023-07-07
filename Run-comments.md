@@ -22,3 +22,56 @@ jobid: 112973 100%, 8 layers CNN with dilation
 
 <img width="744" alt="image" src="https://github.com/abhinav70113/binaryML/assets/56803143/28d00ef3-5584-4340-9a66-45c0680eb76a">
 
+## Accuracy and median result on predicted index and z for presto and NN in both high and low snr case
+Snr group:  0
+Period accuracy:  [42.746616, 11.411992]
+Median percent deviation:  [0.6174823, 3.895078]
+Period accuracy high snr:  [25.338491, 8.7040615]
+Median percent deviation high snr:  [4.298354, 4.499808]
+Period accuracy presto:  [4.83559, 32.108315]
+Median percent deviation presto:  [6.6832833, 0.7514631]
+##################################################### 
+
+
+Snr group:  1
+Period accuracy:  [62.37864, 23.543688]
+Median percent deviation:  [0.35330245, 1.1431981]
+Period accuracy high snr:  [88.1068, 26.456312]
+Median percent deviation high snr:  [0.12091759, 1.053488]
+Period accuracy presto:  [4.3689322, 42.718445]
+Median percent deviation presto:  [6.337023, 0.6096784]
+##################################################### 
+
+
+Snr group:  2
+Period accuracy:  [61.916466, 28.255527]
+Median percent deviation:  [0.32809305, 0.9888868]
+Period accuracy high snr:  [95.331696, 46.437347]
+Median percent deviation high snr:  [0.08494384, 0.566244]
+Period accuracy presto:  [4.668305, 38.57494]
+Median percent deviation presto:  [6.1920104, 0.6242786]
+##################################################### 
+
+
+Snr group:  3
+Period accuracy:  [60.102303, 26.85422]
+Median percent deviation:  [0.3597043, 0.98086214]
+Period accuracy high snr:  [94.62916, 52.941177]
+Median percent deviation high snr:  [0.080702014, 0.45527396]
+Period accuracy presto:  [4.0920715, 43.734013]
+Median percent deviation presto:  [6.4142494, 0.5728261]
+##################################################### 
+
+
+Snr group:  4
+Period accuracy:  [58.666664, 32.8]
+Median percent deviation:  [0.36153185, 0.8409037]
+Period accuracy high snr:  [96.0, 60.8]
+Median percent deviation high snr:  [0.08546711, 0.3697268]
+Period accuracy presto:  [2.9333332, 40.266666]
+Median percent deviation presto:  [6.601511, 0.6326153]
+##################################################### 
+
+
+
+
