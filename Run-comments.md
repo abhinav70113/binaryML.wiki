@@ -1,12 +1,39 @@
 # Best models so far:
 
-## Regressors
+## Best Regressors before hyperparameter tuning (high snr case)
 
 | Predictions | Model type | Median | Accuracy | Val loss | jobid |
 |-------------|-------------|---------|----------|-----------|-------|
 | f,z         | CNN (8 layers + custom loss) | 0.16,0.4 | 79.5,56 | 11.704 | 1051247 |
 | f           | CNN (4 layers + dilation) | 0.132 | 88.5 | 0.8 | 1115202 | 
 | z | CNN (4 l + attention) | 0.3 | 70 | 0.08 | 1115199 | 
+
+## Best Regressors after hyperparameter tuning (high snr case)
+
+| Predictions | Model type | Median | Accuracy | Val loss | jobid | trial index | 
+|-------------|-------------|---------|----------|-----------|-------|---------|
+| f           | CNN (4 layers) | 0.08 | 98.25 | 0.06 | 1280525 | 985 * |
+| z | CNN (4 l + attention) | 0.21 | 75.75 | 0.067 | 1231538_55 | 55 ** |
+# Best Architectures
+| Hyperparameter | z | f |
+| --- | --- | --- |
+| initial_learning_rate | 0.00023 | 0.00011 |
+| decay_rate | 0.6 | 0.5 |
+| num_cnn_layers | 2 | 4 |
+| batch_normalization | False | True |
+| num_attention_layers | 6 | N/A |
+| num_deep_layers | 8 | 2 |
+| input_shape | [400, 1] | [400, 1] |
+| patience | 200 | 400 |
+| epochs | 20000 | 20000 |
+| attention_type | 'simple' | N/A |
+| batch_size | 400 | 400 |
+| deep_layer_size | '[504, 56, 616, 1072, 800, 1392, 1336, 1096]' | '[88, 400]' |
+| conv1d_filters | '[104, 56]' | '[608, 832, 216, 656]' |
+| conv1d_kernel_size | '[13, 15]' | '[75, 94, 112, 114]' |
+| index | 55 | 985 |
+| padding | N/A | "same" |
+| dilation | N/A | false |
 
 ## Chunk Classifiers
 jobid: 112973 100%, 8 layers CNN with dilation
