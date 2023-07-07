@@ -14,7 +14,9 @@
 |-------------|-------------|---------|----------|-----------|-------|---------|
 | f           | CNN (4 layers) | 0.08 | 98.25 | 0.06 | 1280525 | 985 * |
 | z | CNN (4 l + attention) | 0.21 | 75.75 | 0.067 | 1231538_55 | 55 ** |
-# Best Architectures
+
+### Best Architectures
+
 | Hyperparameter | z | f |
 | --- | --- | --- |
 | initial_learning_rate | 0.00023 | 0.00011 |
