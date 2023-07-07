@@ -17,7 +17,7 @@
 
 ### Best Architectures
 
-| Hyperparameter | z | f |
+| Hyperparameter | z (**) | f (*) |
 | --- | --- | --- |
 | initial_learning_rate | 0.00023 | 0.00011 |
 | decay_rate | 0.6 | 0.5 |
