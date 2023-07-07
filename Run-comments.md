@@ -44,10 +44,14 @@ jobid: 112973 100%, 8 layers CNN with dilation
 
 |type|mismatch mean | mismatch median |
 |----|--------------|------------------|
-|true|  0.063 |  0.028 |
-|NN Classifier before tuning|  0.069 |  0.034 |
-|presto|  0.097|  0.039 |
-|PulsarNet| 0.065 | 0.031 |
+|true (high snr)|  0.063 |  0.028 |
+|true (low snr)|0.066|
+|NN Classifier before tuning (high snr)|  0.069 |  0.034 |
+|PulsarNet (after tuning and high snr)| 0.065 | 0.031 |
+|NN Classifier before tuning (low snr)|0.085|
+|presto (high snr ACCEL 1200 best cand)|  0.097|  0.037 |
+|presto (low snr ACCEL 1200 best cand)|0.061|
+
 
 <img width="744" alt="image" src="https://github.com/abhinav70113/binaryML/assets/56803143/28d00ef3-5584-4340-9a66-45c0680eb76a">
 
