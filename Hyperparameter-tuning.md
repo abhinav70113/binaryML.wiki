@@ -1,7 +1,3 @@
-# Run details 
-* runBB : fold snr:300-1200 (2000 samples)  
-* runBC : fold_snr:30-300 (10000 samples)  
-* runBD : fold_snr:5-30 (8000 samples)  
 
 # Best models so far:
 simultaneous predictions of f and z remain a difficult problem. They consistently perform much worse than individual predictions. My guess would be that simultaneous predictions require a much larger model or much larger training sample
