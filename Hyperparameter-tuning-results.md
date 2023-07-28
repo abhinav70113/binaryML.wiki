@@ -1,6 +1,6 @@
 # General
 simultaneous predictions of f and z remain a difficult problem. They consistently perform much worse than individual predictions. My guess would be that simultaneous predictions require a much larger model or much larger training sample
-# CNN network nuances
+# tuning nuances
 * Batch normalization generally good for the network
 * Dilation generally bad for the network
 * same padding is preferred
