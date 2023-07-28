@@ -1,4 +1,5 @@
 # things we have tried
+* Tried to predict the fold snr of a chunk to build a classifier, that can predict the snr to which you can set a threshold. The best such regressor could classify with 71% accuracy as opposed to the classical deep classifier at 81%
 * Tried distributing the entire z range from -50 to 50 in smaller groups of z range. This improved the regressor (to 3-8% acc. instead of the general 2% performance) but still was not comparable to presto (which stands at 14% acc)
 * Tried distributing the total number of samples based on different snr ranges. This performs satisfactorily only for runBC but not for BD.
 
