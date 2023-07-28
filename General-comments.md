@@ -1,3 +1,6 @@
+# Reported metrics
+* Period accuracy gives the number of test simulations for which the predicted index (z or f) lies within 0.5% of the true index.
+
 # Mismatch results with the best models:
 
 |type|mismatch mean | mismatch median |
