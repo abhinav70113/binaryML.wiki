@@ -1,6 +1,4 @@
-# General
-
-## Mismatch results with the best models:
+# Mismatch results with the best models:
 
 |type|mismatch mean | mismatch median |
 |----|--------------|------------------|
