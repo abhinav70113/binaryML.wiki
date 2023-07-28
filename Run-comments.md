@@ -1,8 +1,24 @@
 # Run details 
--runBB : fold snr:300-1200 (2000 samples)
--runBC : fold_snr:30-300 (10000 samples)
--runBD : fold_snr:5-30 (8000 samples)
+* runBB : fold snr:300-1200 (2000 samples)  
+* runBC : fold_snr:30-300 (10000 samples)  
+* runBD : fold_snr:5-30 (8000 samples)  
+
 # Best models so far:
+simultaneous predictions of f and z remain a difficult problem. They consistently perform much worse than individual predictions. My guess would be that simultaneous predictions require a much larger model or much larger training sample
+# tuning nuances
+* Batch normalization generally good for the network
+* Dilation generally bad for the network
+* same padding is preferred
+* smaller batch size (400 instead of 1200) gives better results
+* strongest correlation was for the learning rate, the lower the better (around 0.0001)
+* decay rate performs optimally b/w 0.55-0.65
+* num_cnn_layers best kept b/w 4-6
+* num_deep_layers do not have any strong correlations (tend to be around 2 for f predicitons and around 4 for z predictions)
+* lower average kernel size (around 15) is better
+* average filter size (around 400) was seen as well
+* average number of neurons in dense layers seems to have stronger correlation to accuracy compared to filter or kernel size
+
+![image](https://github.com/abhinav70113/binaryML/assets/56803143/42e90bb5-da97-48b1-bada-c5ed068fd89c)
 
 ## Best Regressors before hyperparameter tuning (high snr case)
 
@@ -66,15 +82,7 @@ jobid: 112973 100%, 8 layers CNN with dilation
 
 <img width="744" alt="image" src="https://github.com/abhinav70113/binaryML/assets/56803143/28d00ef3-5584-4340-9a66-45c0680eb76a">
 
-## Accuracy and median result on predicted index and z for presto and NN in both high and low snr case
-Period accuracy gives the number of test simulations for which the predicted index lies within 0.5% of the true index.
-| Snr group | Period accuracy NN low snr (Frequency) | Period accuracy NN low snr (Z drift) | Median percent deviation NN low snr (Frequency) | Median percent deviation NN low snr (Z drift) | Period accuracy NN high snr (Frequency) | Period accuracy NN high snr (Z drift) | Median percent deviation NN high snr (Frequency) | Median percent deviation NN high snr (Z drift) | Period accuracy presto (Frequency) | Period accuracy presto (Z drift) | Median percent deviation presto (Frequency) | Median percent deviation presto (Z drift) |
-|-----------|----------------------------|-------------------------|--------------------------------------|-----------------------------------|---------------------------------------|------------------------------------|---------------------------------------------|------------------------------------------|------------------------------------|---------------------------------|--------------------------------------------|-----------------------------------------|
-| 0         | 42.746616                  | 11.411992               | 0.6174823                            | 3.895078                         | 25.338491                             | 8.7040615                          | 4.298354                                    | 4.499808                                 | 4.83559                            | 32.108315                       | 6.6832833                                  | 0.7514631                               |
-| 1         | 62.37864                   | 23.543688              | 0.35330245                           | 1.1431981                        | 88.1068                               | 26.456312                          | 0.12091759                                 | 1.053488                                 | 4.3689322                          | 42.718445                       | 6.337023                                   | 0.6096784                               |
-| 2         | 61.916466                  | 28.255527              | 0.32809305                           | 0.9888868                        | 95.331696                             | 46.437347                          | 0.08494384                                 | 0.566244                                 | 4.668305                           | 38.57494                        | 6.1920104                                  | 0.6242786                               |
-| 3         | 60.102303                  | 26.85422               | 0.3597043                            | 0.98086214                       | 94.62916                              | 52.941177                          | 0.080702014                                | 0.45527396                              | 4.0920715                          | 43.734013                       | 6.4142494                                  | 0.5728261                               |
-| 4         | 58.666664                  | 32.8                    | 0.36153185                           | 0.8409037                        | 96.0                                  | 60.8                               | 0.08546711                                 | 0.3697268                                | 2.9333332                          | 40.266666                       | 6.601511                                   | 0.6326153                               |
+
 
 
 
