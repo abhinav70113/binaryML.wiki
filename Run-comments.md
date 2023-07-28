@@ -51,7 +51,7 @@ jobid: 112973 100%, 8 layers CNN with dilation
 |----|--------------|------------------|
 |true (runBB) |  0.063 |  0.028 |
 |true (runBC) |0.066| 0.024 |
-|true (runBD) |0.046959| 0.022472 |
+|true (runBD) |0.047| 0.022 |
 |PulsarNet before tuning (runBB)|  0.069 |  0.034 |
 |PulsarNet after tuning (runBB)| 0.065 | 0.031 |
 |Regressor after tuning (runBC)|0.085| 0.037 |
