@@ -12,8 +12,10 @@
 
 | Predictions | Model type | Median | Accuracy | Val loss | jobid | trial index | 
 |-------------|-------------|---------|----------|-----------|-------|---------|
-| f           | CNN (4 layers) | 0.08 | 98.25 | 0.06 | 1280525 | 985 * |
-| z | CNN (4 l + attention) | 0.21 | 75.75 | 0.067 | 1231538_55 | 55 ** |
+| f (runBB)         | CNN (4 layers) | 0.08 | 98.25 | 0.06 | 1280525 | 985 * |
+| z (runBB) | CNN (2 l + attention) | 0.21 | 75.75 | 0.067 | 1231538_55 | 55 ** |
+| f (runBD) | CNN (4 l) | 3.5 | 12.46 | 2939.13 | | 350 |
+| z (runBD) | CNN (8 l) | 24.8 | 2.02 | 392.7 | | 853 |
 
 ### Best Architectures
 
