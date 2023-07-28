@@ -19,9 +19,7 @@
 
 ### Best Architectures
 
-Here's the table with your additional two dictionaries:
-
-| Hyperparameter | z (**) | f (*) | 3 | 4 |
+| Hyperparameter index | 55 | 985 | 350 | 853 |
 | --- | --- | --- | --- | --- |
 | initial_learning_rate | 0.00023 | 0.00011 | 0.00041 | 0.00048 |
 | decay_rate | 0.6 | 0.5 | 0.8 | 0.7 |
@@ -37,7 +35,6 @@ Here's the table with your additional two dictionaries:
 | deep_layer_size | '[504, 56, 616, 1072, 800, 1392, 1336, 1096]' | '[88, 400]' | '[200, 160, 120, 80]' | '[200, 1784, 2248, 816, 40, 1936, 656, 2296, 2240, 2048]' |
 | conv1d_filters | '[104, 56]' | '[608, 832, 216, 656]' | '[240, 480, 720, 960, 1200, 1440, 1680, 1920]' | '[8, 16, 24, 32]' |
 | conv1d_kernel_size | '[13, 15]' | '[75, 94, 112, 114]' | '[63, 56, 49, 42, 35, 28, 21, 14]' | '[23, 29, 13, 10]' |
-| index | 55 | 985 | 350 | 853 |
 | padding | N/A | "same" | 'valid' | N/A |
 | dilation | N/A | false | False | N/A |
 | num_attention_heads | N/A | N/A | N/A | 2 |
