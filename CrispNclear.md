@@ -12,3 +12,7 @@
 * PulsarNet found the correct signal in the top confidence chunk 65% of times
 * The algorithm found an average of 1339 candidates per simulation
 * Algorithm will not work if there are more than two signals in a 50 bins wide chunk
+* total number of signals above 7 sigma = 10125
+* total number of signals above 7sigma in test set = 2027
+* effective number of signals found by pulsarnet above 7sigma = 1887 (93%)
+* mismatch putting all signals with sigma below 7 as 1: Mean,0.130 and Median,0.025
