@@ -15,4 +15,6 @@
 * total number of signals above 7 sigma = 10125
 * total number of signals above 7sigma in test set = 2027
 * effective number of signals found by pulsarnet above 7sigma = 1887 (93%)
-* mismatch putting all signals with sigma below 7 as 1: Mean,0.130 and Median,0.025
+* mismatch pulsarnet putting all signals with sigma below 7 as 1: Mean,0.130 and Median,0.025
+* mismatch true: Mean,0.033 and Median,0.010
+* mismatch presto: Mean,0.039 and Median,0.012
